@@ -24,7 +24,7 @@ router.post("/logout", logoutUser);
 //louout by email into body which make refreshtoken as null
 router.post("/logoutEmail", logoutEmail);
 
-router.get("/getuser", adminMiddleware,adminOnly, getUser);
+router.get("/getuser",adminOnly, getUser);
 router.get("/getbyname", userGetByName);
 // delte
 router.delete("/deleteById", deleteUser);

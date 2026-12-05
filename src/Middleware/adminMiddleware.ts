@@ -102,7 +102,7 @@ export const adminOnly= async (req:Request,res:Response,next:NextFunction):Promi
       res.json({message:"the user dosnot exist "})
       return 
     }
-    if(user.role!==UserRole.USER){
+    if(user.role==UserRole.ADMIN){
       res.json({
 
         onmessage:"this isnot a user only amdin would be delelte"
